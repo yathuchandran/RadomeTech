@@ -1,0 +1,290 @@
+/* ==========================================================================
+   Radome Technologies - Official AI Platform Stylesheet
+   Typography: Official 'Inter' Font Only (Google Fonts)
+   Theme: Precision AI & Defense Engineering Light Theme
+   Colors: Deep Navy (#0C213F), Electric Blue (#0066CC), Sky Glow (#00B4D8)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --font-official: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --color-navy: #0C213F;
+  --color-blue: #0066CC;
+  --color-blue-light: #EEF6FF;
+  --color-cyan: #00B4D8;
+  --color-slate-bg: #F8FAFC;
+  --color-card-bg: #FFFFFF;
+  --color-border: #E2E8F0;
+}
+
+/* Global Font Application (Official Inter Font Only) */
+html, body, button, input, textarea, select, h1, h2, h3, h4, h5, h6, p, a, span {
+  font-family: var(--font-official) !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-slate-bg);
+  color: #0F172A;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--color-slate-bg);
+}
+
+/* ==========================================================================
+   AI Background & Grid Animations
+   ========================================================================== */
+
+/* Subtle AI Coordinate Grid */
+.bg-ai-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(12, 33, 63, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(12, 33, 63, 0.04) 1px, transparent 1px);
+}
+
+.bg-ai-dots {
+  background-size: 28px 28px;
+  background-image: radial-gradient(rgba(0, 102, 204, 0.12) 1.5px, transparent 1.5px);
+}
+
+/* Neural Canvas Container */
+#neuralCanvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Smooth Floating Animation for AI Assets */
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(0.5deg);
+  }
+}
+
+.animate-float {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+/* AI Scanline Beam Effect */
+@keyframes scanline-glow {
+  0% {
+    top: -10%;
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  85% {
+    opacity: 0.8;
+  }
+  100% {
+    top: 110%;
+    opacity: 0;
+  }
+}
+
+.animate-scanline {
+  animation: scanline-glow 4s ease-in-out infinite;
+}
+
+/* AI Radar Sweep Animation */
+@keyframes radar-sweep {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-radar-sweep {
+  animation: radar-sweep 5s linear infinite;
+}
+
+/* Pulse Glow Keyframes */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(0, 102, 204, 0.4);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 10px rgba(0, 102, 204, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(0, 102, 204, 0);
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ==========================================================================
+   Header & Navigation Styling (Matching Screenshot Exactly)
+   ========================================================================== */
+
+/* Active Navigation Pill State */
+.nav-link {
+  transition: all 0.2s ease;
+  font-weight: 500;
+  color: #334155;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+}
+
+.nav-link:hover {
+  color: var(--color-blue);
+  background-color: #F1F5F9;
+}
+
+.nav-link.active {
+  background-color: var(--color-blue-light) !important;
+  color: var(--color-blue) !important;
+  font-weight: 600 !important;
+}
+
+/* Official Header Contact Button */
+.btn-header-contact {
+  background-color: var(--color-navy);
+  color: #FFFFFF;
+  padding: 0.65rem 1.4rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 8px rgba(12, 33, 63, 0.18);
+}
+
+.btn-header-contact:hover {
+  background-color: #0052A3;
+  box-shadow: 0 6px 16px rgba(0, 102, 204, 0.28);
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   Tactical AI Cards & Components
+   ========================================================================== */
+
+.ai-card {
+  position: relative;
+  background: #FFFFFF;
+  border: 1px solid var(--color-border);
+  border-radius: 0.875rem;
+  box-shadow: 0 2px 12px -2px rgba(12, 33, 63, 0.05);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ai-card:hover {
+  border-color: rgba(0, 102, 204, 0.35);
+  box-shadow: 0 12px 30px -4px rgba(12, 33, 63, 0.09);
+  transform: translateY(-3px);
+}
+
+/* Corner bracket accents */
+.ai-corner {
+  position: relative;
+}
+
+.ai-corner::before,
+.ai-corner::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  pointer-events: none;
+  transition: all 0.25s ease;
+}
+
+.ai-corner::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid var(--color-blue);
+  border-left: 2px solid var(--color-blue);
+}
+
+.ai-corner::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid var(--color-blue);
+  border-right: 2px solid var(--color-blue);
+}
+
+.ai-corner:hover::before,
+.ai-corner:hover::after {
+  width: 14px;
+  height: 14px;
+  border-color: var(--color-cyan);
+}
+
+/* Primary AI Action Button */
+.btn-ai-primary {
+  background: linear-gradient(135deg, #0C213F 0%, #0055B3 100%);
+  color: #FFFFFF;
+  padding: 0.85rem 1.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(12, 33, 63, 0.2);
+}
+
+.btn-ai-primary:hover {
+  background: linear-gradient(135deg, #0066CC 0%, #004494 100%);
+  box-shadow: 0 8px 24px rgba(0, 102, 204, 0.35);
+  transform: translateY(-2px);
+}
+
+.btn-ai-outline {
+  background: #FFFFFF;
+  border: 1.5px solid var(--color-navy);
+  color: var(--color-navy);
+  padding: 0.85rem 1.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.25s ease;
+}
+
+.btn-ai-outline:hover {
+  background: var(--color-navy);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0066CC;
+}
