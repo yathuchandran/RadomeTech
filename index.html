@@ -3,1142 +3,623 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Predictive Maintenance Platform | Radome Technologies</title>
-  <meta name="description" content="Precision AI solutions for Aerospace, Manufacturing, Automotive, and Process industries. Radome Technologies designs and deploys cutting-edge AI solutions for zero-failure environments.">
+  <title>Radome Technologies | Precision AI Systems for Zero-Failure Environments</title>
+  <meta name="description" content="Radome Technologies engineers AI-driven predictive maintenance, computer vision, digital twin, and enterprise analytics systems across Aerospace, Manufacturing, Automotive, and Retail.">
   <link rel="icon" type="image/png" href="assets/images/radomlogo.png">
 
-  <!-- Official Google Font: Inter Only -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
+      darkMode: 'class',
       theme: {
         extend: {
-          fontFamily: {
-            sans: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-          },
+          fontFamily: { sans: ['"Inter"', 'sans-serif'] },
           colors: {
             'radome-navy': '#0C213F',
             'radome-blue': '#0066CC',
-            'radome-light-blue': '#EEF6FF',
             'radome-cyan': '#00B4D8',
           }
         }
       }
-    }
+    };
   </script>
-
-  <!-- Lucide Icons CDN -->
   <script src="https://unpkg.com/lucide@latest"></script>
-
-  <!-- Official Stylesheet -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body class="bg-[#F8FAFC] text-slate-800 antialiased selection:bg-[#0066CC] selection:text-white font-sans">
+<body data-page="home" data-root="." class="surface-page antialiased">
 
-  <!-- ==========================================================================
-       01. TOP HEADER BAR (Exact match to uploaded user screenshot)
-       ========================================================================== -->
-  <div class="bg-white border-b border-slate-200/90 text-[12px] py-2 px-4 sm:px-6 lg:px-8">
-    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
-      
-      <!-- Left: Brand Tagline -->
-      <div class="flex items-center text-slate-500 font-normal">
-        <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#0066CC] mr-2"></span>
-        <strong class="text-[#0066CC] font-bold tracking-wider uppercase text-[12px]">RADOME TECHNOLOGIES</strong>
-        <span class="text-slate-300 mx-2.5">|</span>
-        <span class="text-slate-600 hidden sm:inline">Precision AI Solutions for Zero-Failure Environments</span>
-      </div>
+  <!-- Shared Header & Mega-Dropdown -->
+  <div id="site-header"></div>
 
-      <!-- Right: Location, Phone, Email -->
-      <div class="flex items-center gap-2 sm:gap-4 text-slate-600 text-[12px]">
-        <span class="hidden md:flex items-center gap-1.5">
-          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#0066CC]"></i>
-          <span>ISRO Layout, Bengaluru – 560078</span>
-        </span>
-        <span class="text-slate-300 hidden md:inline">|</span>
-        <a href="tel:+918762640093" class="flex items-center gap-1.5 hover:text-[#0066CC] transition-colors">
-          <i data-lucide="phone" class="w-3.5 h-3.5 text-[#0066CC]"></i>
-          <span>+91 87626 40093</span>
-        </a>
-        <span class="text-slate-300 mx-1">|</span>
-        <a href="mailto:sales@radometech.com" class="flex items-center gap-1.5 hover:text-[#0066CC] transition-colors">
-          <i data-lucide="mail" class="w-3.5 h-3.5 text-[#0066CC]"></i>
-          <span>sales@radometech.com</span>
-        </a>
-      </div>
+  <main>
 
-    </div>
-  </div>
+    <!-- ======================================================================
+         1. HERO BANNER / VIDEO
+         ====================================================================== -->
+    <section class="relative overflow-hidden bg-[#0C213F] text-white border-b border-theme">
+      <!-- Background Video with Poster Fallback -->
+      <video autoplay muted loop playsinline poster="assets/images/hero_radome_defense.jpg" class="absolute inset-0 w-full h-full object-cover opacity-35">
+        <source src="https://www.radometechnologies.com/media/radome/reel/VIDEO_FOR_WEBSITE_17_MB_MVJF9S9.mp4" type="video/mp4">
+      </video>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#060E1A]/95 via-[#0C213F]/85 to-[#0C213F]/55"></div>
 
-  <!-- ==========================================================================
-       02. MAIN NAVIGATION HEADER (Exact match to uploaded user screenshot)
-       ========================================================================== -->
-  <header class="bg-white border-b border-slate-200/80 sticky top-0 z-40 shadow-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      
-      <!-- Left: Logo & Branding with Divider -->
-      <div class="flex items-center gap-4">
-        <a href="#home" class="flex items-center gap-3 group">
-          <div class="w-12 h-12 rounded-xl border border-slate-200 p-1.5 flex items-center justify-center bg-white shadow-xs group-hover:border-[#0066CC] transition-colors">
-            <img src="assets/images/radomlogo.png" alt="Radome Technologies Logo" class="max-h-full max-w-full object-contain">
-          </div>
-          <div>
-            <div class="font-extrabold text-xl tracking-tight leading-none text-[#0C213F]">
-              RADOME <span class="text-[#0066CC]">TECHNOLOGIES</span>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-20 lg:pt-36 lg:pb-28">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs font-bold uppercase tracking-wider text-[#00B4D8] backdrop-blur-sm">
+              <span class="w-2 h-2 rounded-full bg-[#00B4D8] animate-pulse"></span>
+              Zero-Failure AI Engineering
             </div>
-            <span class="text-[11px] text-slate-500 font-medium block mt-1">
-              AI Predictive Maintenance Platform
-            </span>
-          </div>
-        </a>
 
-        <!-- Vertical Divider (from screenshot) -->
-        <div class="h-8 w-px bg-slate-200 mx-2 hidden xl:block"></div>
-      </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]">
+              We Don’t Innovate.<br>
+              We Engineer <span class="text-[#00B4D8]">AI-Driven Systems.</span>
+            </h1>
 
-      <!-- Center: Navigation Items with Active Pill (from screenshot) -->
-      <nav class="hidden lg:flex items-center gap-1 text-[13.5px]">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#what-we-do" class="nav-link">What We Do</a>
-        <a href="#how-we-add-value" class="nav-link">How We Add Value</a>
-        <a href="#prohm" class="nav-link">ProHM+</a>
-        <a href="#our-work" class="nav-link">Our Work</a>
-        <a href="#team" class="nav-link">Explore Team</a>
-        <a href="#achievements" class="nav-link">Achievements</a>
-      </nav>
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+              From military avionics and smart factory lines to tyre vision AI and enterprise analytics — Radome Technologies designs production-grade machine intelligence built for mission-critical precision.
+            </p>
 
-      <!-- Right: Contact Us Button (Exact match from screenshot) -->
-      <div class="flex items-center gap-3">
-        <a href="#contact" class="hidden sm:inline-flex btn-header-contact">
-          <span>Contact Us</span>
-          <i data-lucide="arrow-right" class="w-4 h-4 ml-0.5"></i>
-        </a>
-
-        <!-- Mobile Menu Toggle Button -->
-        <button id="mobileMenuToggle" class="lg:hidden p-2 rounded-lg border border-slate-200 text-slate-700 hover:text-[#0066CC] hover:bg-slate-50 transition-colors" aria-label="Toggle Navigation">
-          <i data-lucide="menu" class="w-6 h-6"></i>
-        </button>
-      </div>
-
-    </div>
-  </header>
-
-  <!-- Mobile Drawer Menu -->
-  <div id="mobileNav" class="hidden fixed inset-0 z-50 bg-white/98 backdrop-blur-xl p-6 lg:hidden flex flex-col justify-between shadow-2xl">
-    <div>
-      <div class="flex items-center justify-between pb-6 border-b border-slate-200">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-lg border border-slate-200 p-1 flex items-center justify-center">
-            <img src="assets/images/radomlogo.png" alt="Radome Logo" class="max-h-full max-w-full object-contain">
-          </div>
-          <div>
-            <span class="font-bold text-[#0C213F] text-base block">RADOME TECHNOLOGIES</span>
-            <span class="text-[10px] text-slate-500">AI Predictive Maintenance Platform</span>
-          </div>
-        </div>
-        <button id="mobileNavClose" class="text-slate-600 hover:text-black p-2">
-          <i data-lucide="x" class="w-6 h-6"></i>
-        </button>
-      </div>
-      <nav class="flex flex-col gap-2 mt-6 font-medium text-base">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#what-we-do" class="nav-link">What We Do</a>
-        <a href="#how-we-add-value" class="nav-link">How We Add Value</a>
-        <a href="#prohm" class="nav-link">ProHM+</a>
-        <a href="#our-work" class="nav-link">Our Work</a>
-        <a href="#team" class="nav-link">Explore Team</a>
-        <a href="#achievements" class="nav-link">Achievements</a>
-      </nav>
-    </div>
-    <div class="pt-6 border-t border-slate-200">
-      <a href="#contact" class="btn-header-contact w-full justify-center py-3 text-center">
-        Contact Us <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
-      </a>
-    </div>
-  </div>
-
-  <!-- ==========================================================================
-       SECTION 1: HOME / HERO (With Restored Hero Radome Defense Image & AI Overlay)
-       ========================================================================== -->
-  <section id="home" class="relative pt-12 pb-20 overflow-hidden bg-ai-grid bg-white border-b border-slate-200/80">
-    
-    <!-- Hero Background Image: hero_radome_defense.jpg with subtle light theme overlay -->
-    <div class="absolute inset-0 z-0 pointer-events-none opacity-[0.14] mix-blend-multiply">
-      <img src="assets/images/hero_radome_defense.jpg" alt="Radome AI Defense Dome" class="w-full h-full object-cover object-center filter contrast-125">
-    </div>
-
-    <!-- Interactive Neural Network Particle Canvas -->
-    <canvas id="neuralCanvas"></canvas>
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        
-        <!-- Left: Exact Hero Copy from Website -->
-        <div class="lg:col-span-7 space-y-6">
-          
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-xs font-semibold text-[#0066CC] shadow-xs">
-            <span class="w-2 h-2 rounded-full bg-[#0066CC] animate-ping"></span>
-            AI PREDICTIVE MAINTENANCE PLATFORM
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="solutions/index.html" class="inline-flex items-center gap-2 bg-[#0066CC] hover:bg-[#0052A3] text-white font-semibold px-6 py-3.5 rounded-xl shadow-lg shadow-blue-900/40 transition-all">
+                <span>Explore Solutions</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <button type="button" id="openHeroVideoBtn" class="inline-flex items-center gap-2.5 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-5 py-3.5 rounded-xl backdrop-blur-sm transition-all cursor-pointer">
+                <i data-lucide="play-circle" class="w-5 h-5 text-[#00B4D8]"></i>
+                <span>Watch Overview Video</span>
+              </button>
+            </div>
           </div>
 
-          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#0C213F] tracking-tight leading-[1.12]">
-            We don't innovate,<br>
-            We engineer<br>
-            <span class="text-[#0066CC]">AI-driven systems</span>
-          </h1>
-
-          <p class="text-lg sm:text-xl font-semibold text-slate-700 leading-snug">
-            Precision AI solutions for Aerospace, Manufacturing, Automotive, and Process industries.
-          </p>
-
-          <p class="text-slate-600 text-base leading-relaxed max-w-2xl">
-            Radome Technologies designs and deploys cutting-edge AI solutions for zero-failure environments. In sectors where downtime is not an option and precision are paramount, our solutions become operational game-changers. We integrate Machine Learning, Deep Learning, Generative AI, and Large Language Models (LLMs) into your current infrastructure seamlessly, empowering smarter decisions, quicker responses, and faster outcomes.
-          </p>
-
-          <!-- Action Buttons -->
-          <div class="flex flex-wrap gap-4 pt-2">
-            <a href="#prohm" class="btn-ai-primary">
-              <span>Explore ProHM+</span>
-              <i data-lucide="arrow-right" class="w-4 h-4"></i>
-            </a>
-            <a href="#what-we-do" class="btn-ai-outline">
-              <span>What We Do</span>
-            </a>
-          </div>
-
-        </div>
-
-        <!-- Right: Restored ProHM+ Digital Twin Image in AI Telemetry HUD Card -->
-        <div class="lg:col-span-5 space-y-6">
-          <div class="ai-card p-6 ai-corner shadow-lg relative overflow-hidden bg-white">
-            
-            <!-- Scanning Line Animation -->
-            <div class="absolute inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-[#0066CC] to-transparent animate-scanline opacity-70 pointer-events-none"></div>
-
-            <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-100 text-xs">
-              <div class="flex items-center gap-2">
-                <i data-lucide="activity" class="w-4 h-4 text-[#0066CC]"></i>
-                <span class="font-bold text-[#0C213F]">PROHM+ AIRCRAFT TELEMETRY</span>
+          <!-- Compact Executive Metrics Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl bg-white/10 border border-white/15 backdrop-blur-md p-6 sm:p-7 space-y-6">
+              <div class="flex items-center justify-between border-b border-white/15 pb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-sky-300">Operational Impact</span>
+                <span class="text-[11px] font-semibold text-emerald-300 bg-emerald-500/20 px-2.5 py-0.5 rounded-full">Production Proven</span>
               </div>
-              <span class="bg-blue-50 text-[#0066CC] px-2 py-0.5 rounded font-semibold text-[11px] border border-blue-200">
-                ACTIVE FLEET
+
+              <div class="grid grid-cols-2 gap-5">
+                <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+                  <div class="text-3xl font-extrabold text-white metric-counter" data-target="150" data-suffix="+">150+</div>
+                  <div class="text-xs text-slate-300 mt-1">ML Models Deployed</div>
+                </div>
+                <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+                  <div class="text-3xl font-extrabold text-[#00B4D8] metric-counter" data-target="21" data-suffix="+">21+</div>
+                  <div class="text-xs text-slate-300 mt-1">Aircrafts Onboarded</div>
+                </div>
+                <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+                  <div class="text-3xl font-extrabold text-white metric-counter" data-target="2" data-suffix="">2</div>
+                  <div class="text-xs text-slate-300 mt-1">Defense Patents Filed</div>
+                </div>
+                <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+                  <div class="text-3xl font-extrabold text-emerald-300 metric-counter" data-target="99.98" data-suffix="%">99.98%</div>
+                  <div class="text-xs text-slate-300 mt-1">System Reliability</div>
+                </div>
+              </div>
+
+              <div class="pt-1 flex items-center justify-between text-xs text-slate-300">
+                <span>5 Core Industry Verticals</span>
+                <a href="capabilities.html" class="text-[#00B4D8] font-semibold hover:underline inline-flex items-center gap-1">
+                  Our Capabilities <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. OUR CAPABILITIES
+         ====================================================================== -->
+    <section class="py-16 sm:py-20 border-b border-theme">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div class="max-w-2xl space-y-2.5">
+            <span class="badge-theme">Our Capabilities</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-heading tracking-tight">
+              End-to-End AI Engineering That Works in the Real World
+            </h2>
+          </div>
+          <a href="capabilities.html" class="btn-secondary shrink-0">
+            <span>View All Capabilities</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="surface-card rounded-2xl p-6 space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-[#EEF6FF] dark:bg-sky-500/10 flex items-center justify-center p-2">
+              <img src="assets/images/home_what_we_do_asset1_k7JEoJ0.png" alt="Predictive AI" class="w-8 h-8 object-contain">
+            </div>
+            <h3 class="text-lg font-bold text-heading">Predictive Health &amp; PHM</h3>
+            <p class="text-sm text-body leading-relaxed">
+              Time-series anomaly detection and Remaining Useful Life (RUL) models built on live operational telemetry.
+            </p>
+          </div>
+
+          <div class="surface-card rounded-2xl p-6 space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-[#EEF6FF] dark:bg-sky-500/10 flex items-center justify-center p-2">
+              <img src="assets/images/home_what_we_do_asset2_jjROA5h.png" alt="Computer Vision" class="w-8 h-8 object-contain">
+            </div>
+            <h3 class="text-lg font-bold text-heading">Vision, OCR &amp; Edge AI</h3>
+            <p class="text-sm text-body leading-relaxed">
+              High-speed inspection, tyre sidewall OCR, and multi-class defect recognition deployed on factory edge appliances.
+            </p>
+          </div>
+
+          <div class="surface-card rounded-2xl p-6 space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-[#EEF6FF] dark:bg-sky-500/10 flex items-center justify-center p-2">
+              <img src="assets/images/home_what_we_do_asset3_bX5CFZm.png" alt="Digital Twins" class="w-8 h-8 object-contain">
+            </div>
+            <h3 class="text-lg font-bold text-heading">Digital Twins &amp; Automation</h3>
+            <p class="text-sm text-body leading-relaxed">
+              Physics-informed virtual replicas enabling continuous monitoring, closed-loop control, and simulation.
+            </p>
+          </div>
+
+          <div class="surface-card rounded-2xl p-6 space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-[#EEF6FF] dark:bg-sky-500/10 flex items-center justify-center p-2">
+              <img src="assets/images/home_what_we_do_asset4_rMX3sxy.png" alt="GenAI & Enterprise Platforms" class="w-8 h-8 object-contain">
+            </div>
+            <h3 class="text-lg font-bold text-heading">Enterprise GenAI &amp; Analytics</h3>
+            <p class="text-sm text-body leading-relaxed">
+              Private RAG assistants, demand forecasting engines, and omnichannel digital platforms built to scale.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. INDUSTRIES WE SERVE
+         ====================================================================== -->
+    <section class="py-16 sm:py-20 surface-alt border-b border-theme">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+          <span class="badge-theme">Industries We Serve</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-heading tracking-tight">
+            Five Core Verticals Powered by Radome AI
+          </h2>
+          <p class="text-sm sm:text-base text-body">
+            Click any industry vertical below to open its dedicated solutions page and product suite.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- 01 Aerospace & Defence -->
+          <a href="solutions/aerospace-defence.html" class="surface-card rounded-2xl overflow-hidden flex flex-col group text-decoration-none">
+            <div class="h-44 relative overflow-hidden">
+              <img src="assets/images/prohm_digital_twin.jpg" alt="Aerospace & Defence Solutions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#0C213F]/90 via-[#0C213F]/30 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0066CC] text-white text-xs font-bold">01</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-3">
+              <div>
+                <h3 class="text-lg font-bold text-heading group-hover:text-[#0066CC] dark:group-hover:text-sky-400 transition-colors">Aerospace &amp; Defence Solutions</h3>
+                <p class="text-xs text-body mt-1.5 leading-relaxed">ProHM+ for Defence &amp; Civil, APM, ROC, FOQA, and next-gen FMS.</p>
+              </div>
+              <span class="text-xs font-semibold text-[#0066CC] dark:text-sky-400 inline-flex items-center gap-1 pt-2">
+                6 Solutions <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
               </span>
             </div>
+          </a>
 
-            <!-- Restored Digital Twin Graphic: prohm_digital_twin.jpg -->
-            <div class="relative rounded-lg overflow-hidden border border-slate-200 mb-4 bg-slate-100 shadow-inner">
-              <img src="assets/images/prohm_digital_twin.jpg" alt="ProHM Aircraft Telemetry Digital Twin" class="w-full h-52 object-cover object-center filter contrast-105 hover:scale-105 transition-transform duration-500">
-              <div class="absolute top-2 left-2 bg-white/95 px-2.5 py-1 rounded text-[11px] font-semibold text-[#0C213F] shadow-sm border border-slate-200">
-                AI Sensor Fusion // Engine #1
-              </div>
-              <div class="absolute bottom-2 right-2 bg-white/95 px-2 py-1 rounded text-[10px] text-emerald-700 font-semibold flex items-center gap-1.5 shadow-sm border border-emerald-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-ping"></span> Real-Time Nominal
-              </div>
+          <!-- 02 Industrial & Manufacturing -->
+          <a href="solutions/industrial-manufacturing.html" class="surface-card rounded-2xl overflow-hidden flex flex-col group text-decoration-none">
+            <div class="h-44 relative overflow-hidden">
+              <img src="assets/images/industrial_ai_precision.jpg" alt="Industrial & Manufacturing AI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#0C213F]/90 via-[#0C213F]/30 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0066CC] text-white text-xs font-bold">02</span>
             </div>
-
-            <!-- Live Telemetry Gauges -->
-            <div class="grid grid-cols-2 gap-3 text-xs">
-              <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-200">
-                <div class="text-slate-500 text-[10px] font-medium flex justify-between">
-                  <span>Exhaust Gas Temp (EGT)</span>
-                  <i data-lucide="thermometer" class="w-3.5 h-3.5 text-[#0066CC]"></i>
-                </div>
-                <div id="telemetryEGT" class="text-lg font-bold text-[#0C213F] mt-0.5">642.4°C</div>
-              </div>
-
-              <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-200">
-                <div class="text-slate-500 text-[10px] font-medium flex justify-between">
-                  <span>Hydraulic Pressure</span>
-                  <i data-lucide="gauge" class="w-3.5 h-3.5 text-[#0066CC]"></i>
-                </div>
-                <div id="telemetryHyd" class="text-lg font-bold text-[#0C213F] mt-0.5">3020 PSI</div>
-              </div>
-
-              <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-200">
-                <div class="text-slate-500 text-[10px] font-medium flex justify-between">
-                  <span>Turbine Vibration</span>
-                  <i data-lucide="waves" class="w-3.5 h-3.5 text-[#0066CC]"></i>
-                </div>
-                <div id="telemetryVib" class="text-lg font-bold text-[#0C213F] mt-0.5">0.11 IPS</div>
-              </div>
-
-              <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-200">
-                <div class="text-slate-500 text-[10px] font-medium flex justify-between">
-                  <span>AI Predictive Health</span>
-                  <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-600"></i>
-                </div>
-                <div id="telemetryScore" class="text-lg font-bold text-emerald-600 mt-0.5">99.88%</div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-
-      <!-- EXACT STATS COUNTERS BAR (from radometechnologies.com) -->
-      <div class="mt-16 pt-10 border-t border-slate-200/90 grid grid-cols-2 md:grid-cols-4 gap-8">
-        
-        <div class="space-y-1 border-l-2 border-[#0066CC] pl-4">
-          <div class="text-3xl sm:text-4xl font-extrabold text-[#0C213F]">
-            <span class="counter-val text-[#0066CC]" data-target="150" data-suffix="+">0</span>
-          </div>
-          <div class="text-sm font-semibold text-slate-700">
-            Machine Learning Models
-          </div>
-        </div>
-
-        <div class="space-y-1 border-l-2 border-[#0066CC] pl-4">
-          <div class="text-3xl sm:text-4xl font-extrabold text-[#0C213F]">
-            <span class="counter-val text-[#0066CC]" data-target="2" data-suffix="">0</span>
-          </div>
-          <div class="text-sm font-semibold text-slate-700">
-            AI/ML Product
-          </div>
-        </div>
-
-        <div class="space-y-1 border-l-2 border-[#0066CC] pl-4">
-          <div class="text-3xl sm:text-4xl font-extrabold text-[#0C213F]">
-            <span class="counter-val text-[#0066CC]" data-target="2" data-suffix="">0</span>
-          </div>
-          <div class="text-sm font-semibold text-slate-700">
-            Patent Filed
-          </div>
-        </div>
-
-        <div class="space-y-1 border-l-2 border-[#0066CC] pl-4">
-          <div class="text-3xl sm:text-4xl font-extrabold text-[#0C213F]">
-            <span class="counter-val text-[#0066CC]" data-target="21" data-suffix="">0</span>
-          </div>
-          <div class="text-sm font-semibold text-slate-700">
-            Aircrafts Onboarded
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       SECTION 2: WHAT WE DO (With Original home_what_do_do_image_rnLdELy.jpg & Icons)
-       ========================================================================== -->
-  <section id="what-we-do" class="py-24 bg-[#F8FAFC] border-b border-slate-200/80 relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        
-        <!-- Left: Original Image & Radar Simulation -->
-        <div class="lg:col-span-5 space-y-6">
-          <div class="relative rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-white p-2">
-            <img src="assets/images/home_what_do_do_image_rnLdELy.jpg" alt="What We Do - Radome Technologies" class="w-full h-80 object-cover rounded-xl filter contrast-105">
-            <div class="absolute inset-0 bg-gradient-to-t from-[#0C213F]/70 via-transparent to-transparent rounded-xl flex items-end p-6">
-              <div class="text-white">
-                <span class="text-xs uppercase font-semibold text-cyan-300 block mb-1">Operational Intelligence</span>
-                <h4 class="text-lg font-bold">AI That Works in the Real World</h4>
-              </div>
-            </div>
-          </div>
-
-          <!-- Interactive Radar Simulation Canvas -->
-          <!-- <div class="ai-card p-5 shadow-sm text-center bg-white">
-            <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100 text-xs">
-              <span class="font-bold text-[#0C213F]">AIR DEFENSE & FLEET RADAR</span>
-              <span class="text-[#0066CC] font-semibold">200 NM SCAN</span>
-            </div>
-            <div class="flex justify-center">
-              <canvas id="radarCanvas" width="340" height="340" class="rounded-full cursor-crosshair shadow-inner"></canvas>
-            </div>
-            <div id="radarTargetInfo" class="mt-3 min-h-[44px]">
-              <div class="text-xs text-slate-500">Hover over radar blips to inspect live aircraft telemetry.</div>
-            </div>
-          </div> -->
-        </div> 
-
-        <!-- Right: Exact Copy from Website -->
-        <div class="lg:col-span-7 space-y-6">
-          
-          <div class="inline-block text-xs font-bold text-[#0066CC] uppercase tracking-wider bg-blue-50 px-3 py-1 rounded-md border border-blue-200">
-            Our Capabilities
-          </div>
-
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0C213F] tracking-tight">
-            What We Do
-          </h2>
-
-          <p class="text-lg font-semibold text-slate-800 leading-snug">
-            We help organizations harness the full potential of Artificial Intelligence to solve complex, high-stakes challenges.
-          </p>
-
-          <p class="text-slate-600 text-base leading-relaxed">
-            Whether it's improving system reliability, automating decisions, or unlocking predictive insights — we deliver AI that works in the real world.
-          </p>
-
-          <!-- 4 Points with Original Icons from radometechnologies.com -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-4">
-            
-            <div class="ai-card p-5 flex items-start gap-4">
-              <div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-200 p-2 flex items-center justify-center shrink-0">
-                <img src="assets/images/home_what_we_do_asset1_k7JEoJ0.png" alt="Build robust AI models" class="w-8 h-8 object-contain">
-              </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-3">
               <div>
-                <p class="text-sm font-semibold text-slate-800 leading-relaxed">
-                  Build robust AI models fuelled by operational data.
-                </p>
+                <h3 class="text-lg font-bold text-heading group-hover:text-[#0066CC] dark:group-hover:text-sky-400 transition-colors">Industrial &amp; Manufacturing AI</h3>
+                <p class="text-xs text-body mt-1.5 leading-relaxed">ProHM+ OEE, Machine Performance Monitoring, Industrial AI, and Digital Twin.</p>
               </div>
+              <span class="text-xs font-semibold text-[#0066CC] dark:text-sky-400 inline-flex items-center gap-1 pt-2">
+                4 Solutions <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </span>
             </div>
+          </a>
 
-            <div class="ai-card p-5 flex items-start gap-4">
-              <div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-200 p-2 flex items-center justify-center shrink-0">
-                <img src="assets/images/home_what_we_do_asset2_jjROA5h.png" alt="Integrate ML and Deep Learning" class="w-8 h-8 object-contain">
-              </div>
+          <!-- 03 Automotive & Tyre -->
+          <a href="solutions/automotive-tyre.html" class="surface-card rounded-2xl overflow-hidden flex flex-col group text-decoration-none">
+            <div class="h-44 relative overflow-hidden">
+              <img src="assets/portfolio/home_portfolioimage5_2qQgm9G.jpg" alt="Automotive & Tyre AI Solutions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#0C213F]/90 via-[#0C213F]/30 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0066CC] text-white text-xs font-bold">03</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-3">
               <div>
-                <p class="text-sm font-semibold text-slate-800 leading-relaxed">
-                  Integrate ML, Deep Learning, and Generative AI across workflows.
-                </p>
+                <h3 class="text-lg font-bold text-heading group-hover:text-[#0066CC] dark:group-hover:text-sky-400 transition-colors">Automotive &amp; Tyre AI Solutions</h3>
+                <p class="text-xs text-body mt-1.5 leading-relaxed">OCR Models, Tyre Defect Classification, and RTD Models for Tyres.</p>
               </div>
+              <span class="text-xs font-semibold text-[#0066CC] dark:text-sky-400 inline-flex items-center gap-1 pt-2">
+                3 Solutions <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </span>
             </div>
+          </a>
 
-            <div class="ai-card p-5 flex items-start gap-4">
-              <div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-200 p-2 flex items-center justify-center shrink-0">
-                <img src="assets/images/home_what_we_do_asset3_bX5CFZm.png" alt="Continuous monitoring" class="w-8 h-8 object-contain">
-              </div>
+          <!-- 04 Retail & Business Analytics -->
+          <a href="solutions/retail-analytics.html" class="surface-card rounded-2xl overflow-hidden flex flex-col group text-decoration-none">
+            <div class="h-44 relative overflow-hidden">
+              <img src="assets/portfolio/mediaGalary3_nSDO0ym.jpg" alt="Retail & Business Analytics" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#0C213F]/90 via-[#0C213F]/30 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0066CC] text-white text-xs font-bold">04</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-3">
               <div>
-                <p class="text-sm font-semibold text-slate-800 leading-relaxed">
-                  Enable continuous performance monitoring and smart automation.
-                </p>
+                <h3 class="text-lg font-bold text-heading group-hover:text-[#0066CC] dark:group-hover:text-sky-400 transition-colors">Retail &amp; Business Analytics</h3>
+                <p class="text-xs text-body mt-1.5 leading-relaxed">Logismart Forecasting, Retail Barcode Web Scraping (CCM), and SS Mobiles Analytics.</p>
               </div>
+              <span class="text-xs font-semibold text-[#0066CC] dark:text-sky-400 inline-flex items-center gap-1 pt-2">
+                3 Solutions <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </span>
             </div>
+          </a>
 
-            <div class="ai-card p-5 flex items-start gap-4">
-              <div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-200 p-2 flex items-center justify-center shrink-0">
-                <img src="assets/images/home_what_we_do_asset4_rMX3sxy.png" alt="End to end transformation" class="w-8 h-8 object-contain">
-              </div>
+          <!-- 05 Digital Platforms & Solutions -->
+          <a href="solutions/digital-platforms.html" class="surface-card rounded-2xl overflow-hidden flex flex-col group text-decoration-none">
+            <div class="h-44 relative overflow-hidden">
+              <img src="assets/images/Home_into_image_g6czVqe.jpg" alt="Digital Platforms & Solutions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#0C213F]/90 via-[#0C213F]/30 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0066CC] text-white text-xs font-bold">05</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-3">
               <div>
-                <p class="text-sm font-semibold text-slate-800 leading-relaxed">
-                  Support end-to-end transformation — from design to deployment.
-                </p>
+                <h3 class="text-lg font-bold text-heading group-hover:text-[#0066CC] dark:group-hover:text-sky-400 transition-colors">Digital Platforms &amp; Solutions</h3>
+                <p class="text-xs text-body mt-1.5 leading-relaxed">Duostore omnichannel commerce engine and Elivate AI enterprise GenAI workspace.</p>
               </div>
+              <span class="text-xs font-semibold text-[#0066CC] dark:text-sky-400 inline-flex items-center gap-1 pt-2">
+                2 Solutions <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </span>
             </div>
+          </a>
 
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       SECTION 3: HOW WE ADD VALUE (With Original home_valuecard_asset Icons)
-       ========================================================================== -->
-  <section id="how-we-add-value" class="py-24 bg-white border-b border-slate-200/80 relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-        <div class="inline-block text-xs font-bold text-[#0066CC] uppercase tracking-wider bg-blue-50 px-3 py-1 rounded-md border border-blue-200">
-          Value Proposition
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0C213F] tracking-tight">
-          How We Add Value
-        </h2>
-        <p class="text-xl font-bold text-[#0066CC]">
-          We don't just deploy algorithms — we design outcomes.
-        </p>
-        <p class="text-slate-600 text-base leading-relaxed">
-          By blending AI expertise with system-level thinking, we ensure that every solution delivers measurable impact.
-        </p>
-      </div>
-
-      <!-- 4 Value Cards with Original Icons from radometechnologies.com -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        
-        <div class="ai-card p-6 text-center space-y-4 group">
-          <div class="w-16 h-16 rounded-2xl bg-blue-50 border border-blue-100 mx-auto flex items-center justify-center p-3 group-hover:scale-110 transition-transform">
-            <img src="assets/images/home_valuecard_asset1_IkZ8pDL.png" alt="Smarter decisions" class="w-10 h-10 object-contain">
-          </div>
-          <h3 class="text-base font-bold text-[#0C213F] leading-snug">
-            Smarter decisions through intelligent insights
-          </h3>
-        </div>
-
-        <div class="ai-card p-6 text-center space-y-4 group">
-          <div class="w-16 h-16 rounded-2xl bg-blue-50 border border-blue-100 mx-auto flex items-center justify-center p-3 group-hover:scale-110 transition-transform">
-            <img src="assets/images/home_valuecard_asset2_6QUhvt9.png" alt="Operational excellence" class="w-10 h-10 object-contain">
-          </div>
-          <h3 class="text-base font-bold text-[#0C213F] leading-snug">
-            Operational excellence with predictive analytics
-          </h3>
-        </div>
-
-        <div class="ai-card p-6 text-center space-y-4 group">
-          <div class="w-16 h-16 rounded-2xl bg-blue-50 border border-blue-100 mx-auto flex items-center justify-center p-3 group-hover:scale-110 transition-transform">
-            <img src="assets/images/home_valuecard_asset3_HzTktCg.png" alt="Reduced downtime" class="w-10 h-10 object-contain">
-          </div>
-          <h3 class="text-base font-bold text-[#0C213F] leading-snug">
-            Reduced downtime, increased reliability
-          </h3>
-        </div>
-
-        <div class="ai-card p-6 text-center space-y-4 group">
-          <div class="w-16 h-16 rounded-2xl bg-blue-50 border border-blue-100 mx-auto flex items-center justify-center p-3 group-hover:scale-110 transition-transform">
-            <img src="assets/images/home_valuecard_asset4_EO2ZPb0.png" alt="Scalable transformation" class="w-10 h-10 object-contain">
-          </div>
-          <h3 class="text-base font-bold text-[#0C213F] leading-snug">
-            Scalable transformation across environments
-          </h3>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       SECTION 4: PROHM+ (With Restored prohm_digital_twin.jpg)
-       ========================================================================== -->
-  <section id="prohm" class="py-24 bg-[#F8FAFC] border-b border-slate-200/80 relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="max-w-3xl mb-12 space-y-4">
-        <div class="inline-block text-xs font-bold text-[#0066CC] uppercase tracking-wider bg-blue-50 px-3 py-1 rounded-md border border-blue-200">
-          Flagship Product
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0C213F] tracking-tight">
-          ProHM+
-        </h2>
-        <p class="text-xl font-bold text-[#0066CC]">
-          ProHM+ Aerospace Safety Engineering Intelligence
-        </p>
-        <p class="text-slate-600 text-base leading-relaxed">
-          ProHM+ is a next-generation AI-powered platform designed to elevate the safety, efficiency, and performance of aircraft operations. Acting as an intelligent co-pilot, it serves both defense and commercial aviation fleets by seamlessly integrating with avionics systems to monitor aircraft condition, optimize flight performance, and ensure regulatory compliance across operations.
-        </p>
-      </div>
-
-      <!-- Restored Feature Image Showcase: prohm_digital_twin.jpg -->
-      <div class="relative rounded-2xl overflow-hidden border border-slate-200 mb-12 shadow-lg bg-white">
-        <img src="assets/images/prohm_digital_twin.jpg" alt="ProHM Digital Twin Architecture" class="w-full h-80 sm:h-96 object-cover object-center filter brightness-100">
-        <div class="absolute inset-0 bg-gradient-to-t from-[#0C213F]/85 via-transparent to-transparent flex items-end p-8">
-          <div class="text-white space-y-2">
-            <span class="text-xs font-semibold text-cyan-300 uppercase tracking-wider bg-white/20 backdrop-blur-sm px-3 py-1 rounded">
-              Predictive Maintenance & Aircraft Monitoring
+          <!-- All Solutions Directory Card -->
+          <a href="solutions/index.html" class="rounded-2xl p-6 flex flex-col justify-between bg-gradient-to-br from-[#0C213F] to-[#0066CC] text-white shadow-lg hover:brightness-110 transition-all text-decoration-none">
+            <div class="space-y-3">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-white/15">Complete Portfolio</span>
+              <h3 class="text-2xl font-extrabold leading-snug">Explore All 18 Products &amp; AI Models</h3>
+              <p class="text-xs text-slate-200 leading-relaxed">
+                Browse technical architectures, deployment models, and performance benchmarks across every domain.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-2 text-sm font-bold pt-6">
+              Open Solutions Directory <i data-lucide="arrow-right" class="w-4 h-4"></i>
             </span>
-            <h3 class="text-2xl sm:text-3xl font-bold">Full Aircraft Avionics & Condition Monitoring</h3>
-          </div>
-        </div>
-      </div>
-
-      <!-- Key Modules from Original ProHM+ Page -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        
-        <!-- Module 1: AHM -->
-        <div class="ai-card p-8 space-y-4">
-          <div class="flex items-center justify-between">
-            <h3 class="text-xl font-bold text-[#0C213F]">Aircraft Health Monitoring (AHM)</h3>
-            <span class="text-xs bg-blue-50 text-[#0066CC] px-2.5 py-1 rounded-md font-semibold border border-blue-200">Module 01</span>
-          </div>
-          <p class="text-sm font-semibold text-[#0066CC]">Function:</p>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Continuously supervises onboard systems such as engines, hydraulics, avionics, and electrical components.
-          </p>
-          <ul class="space-y-2 text-sm text-slate-700 pt-2 border-t border-slate-100">
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Detects early signs of engine deterioration</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Employs machine learning for predictive diagnostics</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Recommends proactive maintenance actions to avoid faults</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Minimizes unscheduled downtime and enhances fleet readiness</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Module 2: APM -->
-        <div class="ai-card p-8 space-y-4">
-          <div class="flex items-center justify-between">
-            <h3 class="text-xl font-bold text-[#0C213F]">Aircraft Performance Monitoring (APM)</h3>
-            <span class="text-xs bg-blue-50 text-[#0066CC] px-2.5 py-1 rounded-md font-semibold border border-blue-200">Module 02</span>
-          </div>
-          <p class="text-sm font-semibold text-[#0066CC]">Function:</p>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Analyses collected flight data altitude, Exhaust gas temperature (EGT), Fuel Flow, and other sensor inputs evaluate and optimize aircraft performance over time.
-          </p>
-          <ul class="space-y-2 text-sm text-slate-700 pt-2 border-t border-slate-100">
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>AI models analyse historical and in-flight patterns to suggest fuel-saving flight behaviours</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Benchmarks performance based on aircraft type and usage profiles</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Generates efficiency metrics aligned with environmental standards</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Module 3: FOQA -->
-        <div class="ai-card p-8 space-y-4">
-          <div class="flex items-center justify-between">
-            <h3 class="text-xl font-bold text-[#0C213F]">Flight Operations Quality Assurance (FOQA)</h3>
-            <span class="text-xs bg-blue-50 text-[#0066CC] px-2.5 py-1 rounded-md font-semibold border border-blue-200">Module 03</span>
-          </div>
-          <p class="text-sm font-semibold text-[#0066CC]">Function:</p>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Consolidates data from flight recorders, sensors, and logs to monitor safety and procedural adherence.
-          </p>
-          <ul class="space-y-2 text-sm text-slate-700 pt-2 border-t border-slate-100">
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Automates post-flight evaluations and anomaly detection</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Analyses critical flight phases and flight exceedance</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Produces in-depth safety and compliance reports</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Module 4: Fuel Analytics -->
-        <div class="ai-card p-8 space-y-4">
-          <div class="flex items-center justify-between">
-            <h3 class="text-xl font-bold text-[#0C213F]">Fuel Analytics</h3>
-            <span class="text-xs bg-blue-50 text-[#0066CC] px-2.5 py-1 rounded-md font-semibold border border-blue-200">Module 04</span>
-          </div>
-          <p class="text-sm font-semibold text-[#0066CC]">Function:</p>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Tracks fuel usage trends, identifies inefficiencies, and supports compliance with global emissions regulations.
-          </p>
-          <ul class="space-y-2 text-sm text-slate-700 pt-2 border-t border-slate-100">
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Monitors fuel burn rates and usage patterns across flights</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Uses historical data to fine-tune fueling strategies</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="check-circle" class="w-4 h-4 text-[#0066CC] shrink-0 mt-0.5"></i>
-              <span>Supports emissions reporting aligned with CORSIA and ICAO norms</span>
-            </li>
-          </ul>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       SECTION 5: OUR WORK (With Restored industrial_ai_precision.jpg & Portfolio)
-       ========================================================================== -->
-  <section id="our-work" class="py-24 bg-white border-b border-slate-200/80 relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-16">
-        <div class="lg:col-span-8 space-y-3">
-          <div class="inline-block text-xs font-bold text-[#0066CC] uppercase tracking-wider bg-blue-50 px-3 py-1 rounded-md border border-blue-200">
-            Case Studies & Projects
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0C213F] tracking-tight">
-            Our work is not just technical, it's transformational.
-          </h2>
-          <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-3xl">
-            We’ve engineered AI that operates across aircraft systems, industrial plants, extraction sites, and production lines, always built for precision, reliability, and measurable impact.
-          </p>
-        </div>
-
-        <div class="lg:col-span-4 lg:text-right">
-          <a href="https://www.radometechnologies.com/media/radome/reel/VIDEO_FOR_WEBSITE_17_MB_MVJF9S9.mp4" target="_blank" rel="noopener" class="btn-ai-primary inline-flex">
-            <i data-lucide="play" class="w-4 h-4"></i>
-            <span>Watch Full Video</span>
           </a>
         </div>
       </div>
+    </section>
 
-      <!-- Restored Feature Image Showcase: industrial_ai_precision.jpg -->
-      <div class="relative rounded-2xl overflow-hidden border border-slate-200 mb-12 shadow-lg bg-white">
-        <img src="assets/images/industrial_ai_precision.jpg" alt="Industrial AI Precision Manufacturing" class="w-full h-80 sm:h-96 object-cover object-center filter brightness-100">
-        <div class="absolute inset-0 bg-gradient-to-t from-[#0C213F]/85 via-transparent to-transparent flex items-end p-8">
-          <div class="text-white space-y-2">
-            <span class="text-xs font-semibold text-cyan-300 uppercase tracking-wider bg-white/20 backdrop-blur-sm px-3 py-1 rounded">
-              High-Precision Industrial Intelligence
-            </span>
-            <h3 class="text-2xl sm:text-3xl font-bold">Closed-Loop AI Precision for Zero-Failure Systems</h3>
-          </div>
-        </div>
-      </div>
+    <!-- ======================================================================
+         4. WHY CHOOSE RADOME (SLIDE) & PROVEN SUCCESS STORIES
+         ====================================================================== -->
+    <section class="py-16 sm:py-20 border-b border-theme">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
 
-      <!-- Industries We Power (from our-works page) -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-        
-        <div class="ai-card p-6 space-y-3">
-          <div class="w-10 h-10 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0066CC]">
-            <i data-lucide="plane" class="w-5 h-5"></i>
-          </div>
-          <h3 class="text-lg font-bold text-[#0C213F]">Aerospace & Defense</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            AI-powered insights, tailored to every tail number — delivering aircraft-specific diagnostics, predictive maintenance, and mission-readiness.
-          </p>
-        </div>
-
-        <div class="ai-card p-6 space-y-3">
-          <div class="w-10 h-10 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0066CC]">
-            <i data-lucide="cog" class="w-5 h-5"></i>
-          </div>
-          <h3 class="text-lg font-bold text-[#0C213F]">Manufacturing</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            AI-driven optimization for CNCs, lathes, robotics, and other industrial systems enables seamless automation, reduced downtime, and smarter production decisions.
-          </p>
-        </div>
-
-        <div class="ai-card p-6 space-y-3">
-          <div class="w-10 h-10 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0066CC]">
-            <i data-lucide="flame" class="w-5 h-5"></i>
-          </div>
-          <h3 class="text-lg font-bold text-[#0C213F]">Process Industry</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            AI-powered systems enhance performance, boost equipment reliability, and reduce variability across process-driven industries such as oil extraction and materials processing.
-          </p>
-        </div>
-
-        <div class="ai-card p-6 space-y-3">
-          <div class="w-10 h-10 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0066CC]">
-            <i data-lucide="truck" class="w-5 h-5"></i>
-          </div>
-          <h3 class="text-lg font-bold text-[#0C213F]">Automotive industry</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            AI-driven optimization for automotive manufacturing, diagnostics, and in-vehicle systems enables smarter assembly, reduced downtime, and enhanced operational reliability.
-          </p>
-        </div>
-
-      </div>
-
-      <!-- Real Portfolio Gallery Images from Website -->
-      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-        <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50 h-44">
-          <img src="assets/portfolio/home_portfolioimage1_FkjMu4A.jpg" alt="Radome Project 1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
-        </div>
-        <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50 h-44">
-          <img src="assets/portfolio/home_portfolioimage2_w3CROJK.jpg" alt="Radome Project 2" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
-        </div>
-        <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50 h-44">
-          <img src="assets/portfolio/home_portfolioimage3_eZxdTgD.jpg" alt="Radome Project 3" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
-        </div>
-        <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50 h-44">
-          <img src="assets/portfolio/home_portfolioimage4_i7ivexS.jpg" alt="Radome Project 4" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
-        </div>
-        <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-slate-50 h-44">
-          <img src="assets/portfolio/home_portfolioimage5_2qQgm9G.jpg" alt="Radome Project 5" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       SECTION 6: EXPLORE TEAM (With Authentic Team Photos from radometechnologies.com)
-       ========================================================================== -->
-  <section id="team" class="py-24 bg-[#F8FAFC] border-b border-slate-200/80 relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="max-w-3xl mb-16 space-y-4">
-        <div class="inline-block text-xs font-bold text-[#0066CC] uppercase tracking-wider bg-blue-50 px-3 py-1 rounded-md border border-blue-200">
-          Radome Leadership
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0C213F] tracking-tight">
-          Explore Team
-        </h2>
-        <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
-          They code with purpose. Design with vision. Strategize with scale. Radome’s team is a powerhouse of AI engineers, data alchemists, and industry futurists — all united by one goal: to build intelligence that performs, predicts, and propels.
-        </p>
-      </div>
-
-      <!-- Real Team Members from radometechnologies.com with Authentic Photos -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
-        
-        <!-- Member 1: Nagendra Prasad Kumble -->
-        <div class="ai-card p-5 text-center space-y-4 bg-white">
-          <div class="w-full h-56 rounded-xl overflow-hidden bg-slate-100 border border-slate-200">
-            <img src="assets/team/team_member1_Ftt4pkt.png" alt="Nagendra Prasad Kumble" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300">
-          </div>
-          <div>
-            <h3 class="text-base font-bold text-[#0C213F]">Nagendra Prasad Kumble</h3>
-            <span class="text-xs font-semibold text-[#0066CC] block mt-0.5">Founder &amp; CEO</span>
-            <p class="text-xs text-slate-500 mt-2 leading-relaxed">
-              Passionate Engineer with 15 years in Aerospace &amp; Defence industries, Aerostructures, Electronic and Mechanical System Integration.
-            </p>
-          </div>
-        </div>
-
-        <!-- Member 2: Sowmya M -->
-        <div class="ai-card p-5 text-center space-y-4 bg-white">
-          <div class="w-full h-56 rounded-xl overflow-hidden bg-slate-100 border border-slate-200">
-            <img src="assets/team/team_member2_KFrXK9j.png" alt="Sowmya M" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300">
-          </div>
-          <div>
-            <h3 class="text-base font-bold text-[#0C213F]">Sowmya M</h3>
-            <span class="text-xs font-semibold text-[#0066CC] block mt-0.5">Key Account Manager</span>
-            <p class="text-xs text-slate-500 mt-2 leading-relaxed">
-              18 years of experience in Business Operations, Sales, and Customer Service, specializing in Key Account Management.
-            </p>
-          </div>
-        </div>
-
-        <!-- Member 3: Umesh Chandra -->
-        <div class="ai-card p-5 text-center space-y-4 bg-white">
-          <div class="w-full h-56 rounded-xl overflow-hidden bg-slate-100 border border-slate-200">
-            <img src="assets/team/team_member3_rusckRT.png" alt="Umesh Chandra" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300">
-          </div>
-          <div>
-            <h3 class="text-base font-bold text-[#0C213F]">Umesh Chandra</h3>
-            <span class="text-xs font-semibold text-[#0066CC] block mt-0.5">Business Advisor</span>
-            <p class="text-xs text-slate-500 mt-2 leading-relaxed">
-              Consulting coach in Global engineering strategy development, Offshoring, R&amp;D, product development, and manufacturing.
-            </p>
-          </div>
-        </div>
-
-        <!-- Member 4: Shruti KR -->
-        <div class="ai-card p-5 text-center space-y-4 bg-white">
-          <div class="w-full h-56 rounded-xl overflow-hidden bg-slate-100 border border-slate-200">
-            <img src="assets/team/team_member4_Vu7KY7w.png" alt="Shruti KR" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300">
-          </div>
-          <div>
-            <h3 class="text-base font-bold text-[#0C213F]">Shruti KR</h3>
-            <span class="text-xs font-semibold text-[#0066CC] block mt-0.5">Head Of HRD</span>
-            <p class="text-xs text-slate-500 mt-2 leading-relaxed">
-              Experienced human resource professional supporting management by providing human resources advice, counsel, and decisions.
-            </p>
-          </div>
-        </div>
-
-        <!-- Member 5: Chandan Singh -->
-        <div class="ai-card p-5 text-center space-y-4 bg-white">
-          <div class="w-full h-56 rounded-xl overflow-hidden bg-slate-100 border border-slate-200">
-            <img src="assets/team/team_member5_E8dRykR.png" alt="Chandan Singh" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300">
-          </div>
-          <div>
-            <h3 class="text-base font-bold text-[#0C213F]">Chandan Singh</h3>
-            <span class="text-xs font-semibold text-[#0066CC] block mt-0.5">Director of Operations</span>
-            <p class="text-xs text-slate-500 mt-2 leading-relaxed">
-              PMP-certified professional with 16+ years in IT/ITES operations, project management, and service delivery.
-            </p>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       SECTION 7: ACHIEVEMENTS AND RECOGNITIONS (With Original Certificates & Award)
-       ========================================================================== -->
-  <section id="achievements" class="py-24 bg-white border-b border-slate-200/80 relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
-        <div class="inline-block text-xs font-bold text-[#0066CC] uppercase tracking-wider bg-blue-50 px-3 py-1 rounded-md border border-blue-200">
-          Accreditations
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0C213F] tracking-tight">
-          Achievements and Recognitions
-        </h2>
-      </div>
-
-      <!-- Real Certificates and Award Image from Website -->
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
-        
-        <div class="ai-card p-4 text-center space-y-3">
-          <div class="h-44 bg-slate-50 rounded-lg border border-slate-200 p-2 flex items-center justify-center overflow-hidden">
-            <img src="assets/certificates/Certificate-01_VZPJxu0.png" alt="Radome Certificate 1" class="max-h-full max-w-full object-contain hover:scale-105 transition-transform">
-          </div>
-          <span class="text-xs font-semibold text-slate-700 block">Certificate 01</span>
-        </div>
-
-        <div class="ai-card p-4 text-center space-y-3">
-          <div class="h-44 bg-slate-50 rounded-lg border border-slate-200 p-2 flex items-center justify-center overflow-hidden">
-            <img src="assets/certificates/Certificate-02_5dKXyd5.png" alt="Radome Certificate 2" class="max-h-full max-w-full object-contain hover:scale-105 transition-transform">
-          </div>
-          <span class="text-xs font-semibold text-slate-700 block">Certificate 02</span>
-        </div>
-
-        <div class="ai-card p-4 text-center space-y-3">
-          <div class="h-44 bg-slate-50 rounded-lg border border-slate-200 p-2 flex items-center justify-center overflow-hidden">
-            <img src="assets/certificates/Certificate-03_7sCAsse.png" alt="Radome Certificate 3" class="max-h-full max-w-full object-contain hover:scale-105 transition-transform">
-          </div>
-          <span class="text-xs font-semibold text-slate-700 block">Certificate 03</span>
-        </div>
-
-        <div class="ai-card p-4 text-center space-y-3">
-          <div class="h-44 bg-slate-50 rounded-lg border border-slate-200 p-2 flex items-center justify-center overflow-hidden">
-            <img src="assets/certificates/Certificate-04_VAgnQxG.png" alt="Radome Certificate 4" class="max-h-full max-w-full object-contain hover:scale-105 transition-transform">
-          </div>
-          <span class="text-xs font-semibold text-slate-700 block">Certificate 04</span>
-        </div>
-
-        <div class="ai-card p-4 text-center space-y-3">
-          <div class="h-44 bg-slate-50 rounded-lg border border-slate-200 p-2 flex items-center justify-center overflow-hidden">
-            <img src="assets/certificates/award_image_JgfCg4f.png" alt="Radome Recognition Award" class="max-h-full max-w-full object-contain hover:scale-105 transition-transform">
-          </div>
-          <span class="text-xs font-semibold text-[#0066CC] block font-bold">Innovation Award</span>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       SECTION 8: CONTACT US (Exact details from radometechnologies.com/contact/)
-       ========================================================================== -->
-  <section id="contact" class="py-24 bg-[#F8FAFC] relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-        
-        <!-- Left: Exact Location & Contact Details -->
-        <div class="lg:col-span-5 space-y-6">
-          <div class="inline-block text-xs font-bold text-[#0066CC] uppercase tracking-wider bg-blue-50 px-3 py-1 rounded-md border border-blue-200">
-            Contact Us
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0C213F] tracking-tight">
-            Let’s Build Intelligence That Performs
-          </h2>
-          <p class="text-slate-600 text-base leading-relaxed">
-            Whether you're solving for reliability in the sky, precision on the shop floor, or predictability in complex processes — we’re here to engineer the intelligence behind it.
-          </p>
-
-          <div class="ai-card p-6 space-y-4 bg-white">
-            <div class="flex items-start gap-3.5">
-              <div class="w-9 h-9 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0066CC] shrink-0 mt-0.5">
-                <i data-lucide="map-pin" class="w-4 h-4"></i>
-              </div>
-              <div>
-                <strong class="text-[#0C213F] text-sm block font-bold">Our Location</strong>
-                <p class="text-slate-600 text-xs mt-1 leading-relaxed">
-                  Radome Technologies &amp; Services Pvt Ltd<br>
-                  #531, 2nd Floor, 14th Cross Rd, 2nd Stage,<br>
-                  ISRO Layout, Bengaluru, Karnataka : 560078
-                </p>
-              </div>
-            </div>
-
-            <div class="flex items-start gap-3.5 pt-3 border-t border-slate-100">
-              <div class="w-9 h-9 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0066CC] shrink-0 mt-0.5">
-                <i data-lucide="phone" class="w-4 h-4"></i>
-              </div>
-              <div>
-                <strong class="text-[#0C213F] text-sm block font-bold">Phone Us</strong>
-                <a href="tel:+918762640093" class="text-slate-700 hover:text-[#0066CC] text-xs block mt-1 font-medium">+91 87626 40093</a>
-                <a href="tel:+919108262004" class="text-slate-700 hover:text-[#0066CC] text-xs block font-medium">+91 91082 62004</a>
-              </div>
-            </div>
-
-            <div class="flex items-start gap-3.5 pt-3 border-t border-slate-100">
-              <div class="w-9 h-9 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0066CC] shrink-0 mt-0.5">
-                <i data-lucide="mail" class="w-4 h-4"></i>
-              </div>
-              <div>
-                <strong class="text-[#0C213F] text-sm block font-bold">Mail Us</strong>
-                <a href="mailto:sales@radometech.com" class="text-[#0066CC] hover:underline text-xs block mt-1 font-medium">sales@radometech.com</a>
-              </div>
-            </div>
-
-            <div class="flex items-start gap-3.5 pt-3 border-t border-slate-100">
-              <div class="w-9 h-9 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0066CC] shrink-0 mt-0.5">
-                <i data-lucide="clock" class="w-4 h-4"></i>
-              </div>
-              <div>
-                <strong class="text-[#0C213F] text-sm block font-bold">Working Hours</strong>
-                <p class="text-slate-600 text-xs mt-1">Monday - Friday: 9 AM – 6 PM IST</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right: Official Enquiry Form -->
-        <div class="lg:col-span-7">
-          <div class="ai-card p-8 bg-white shadow-lg">
-            
-            <h3 class="text-xl font-bold text-[#0C213F] mb-1">
-              Reach out to explore how AI can transform your operations
-            </h3>
-            <p class="text-xs text-slate-500 mb-6">Send an enquiry to our engineering team.</p>
-
-            <form id="contactForm" class="space-y-4">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1">Your Name *</label>
-                  <input type="text" name="name" required placeholder="Enter your full name" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-[#0066CC] focus:bg-white transition-all">
-                </div>
-
-                <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1">Your Email *</label>
-                  <input type="email" name="email" required placeholder="Enter your email address" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-[#0066CC] focus:bg-white transition-all">
-                </div>
-              </div>
-
-              <div>
-                <label class="block text-xs font-semibold text-slate-700 mb-1">Phone Number</label>
-                <input type="tel" name="phone" placeholder="Enter contact number" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-[#0066CC] focus:bg-white transition-all">
-              </div>
-
-              <div>
-                <label class="block text-xs font-semibold text-slate-700 mb-1">Message *</label>
-                <textarea name="message" rows="4" required placeholder="How can Radome Technologies assist your operations?" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-[#0066CC] focus:bg-white transition-all"></textarea>
-              </div>
-
-              <div id="contactFeedback"></div>
-
-              <button type="submit" class="btn-ai-primary w-full justify-center text-center py-3">
-                <span>Send Message</span>
-                <i data-lucide="send" class="w-4 h-4"></i>
-              </button>
-            </form>
-
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       SECTION 9: NEWSLETTER & FOOTER (Exact content from radometechnologies.com)
-       ========================================================================== -->
-  <footer class="bg-[#0C213F] text-slate-300 pt-16 pb-12 text-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <!-- Newsletter Banner (from website) -->
-      <div class="pb-12 border-b border-slate-700/70 mb-12 flex flex-col md:flex-row items-center justify-between gap-6">
-        <div>
-          <h3 class="text-xl sm:text-2xl font-bold text-white">
-            Ready to build intelligent systems that deliver real results?
-          </h3>
-          <p class="text-slate-400 text-sm mt-1">Subscribe to Our Newsletter</p>
-        </div>
-        <div class="flex w-full md:w-auto max-w-md gap-2">
-          <input type="email" placeholder="Enter your email" class="bg-white/10 border border-white/20 rounded-lg px-4 py-2.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#00B4D8] w-full">
-          <button class="bg-[#0066CC] hover:bg-[#0055B3] text-white px-5 py-2.5 rounded-lg font-semibold text-sm shrink-0 transition-colors">
-            Subscribe
-          </button>
-        </div>
-      </div>
-
-      <!-- Footer Columns -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-700/70">
-        
-        <!-- Col 1: Brand & Slogan -->
-        <div class="space-y-4">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-lg bg-white p-1 flex items-center justify-center">
-              <img src="assets/images/radomlogo.png" alt="Radome Logo" class="max-h-full max-w-full object-contain">
-            </div>
+        <!-- Why Choose Radome Interactive Slider -->
+        <div id="whySliderContainer" class="surface-card-static rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-6 border-b border-theme">
             <div>
-              <span class="font-bold text-white text-base block">RADOME TECHNOLOGIES</span>
-              <span class="text-[10px] text-slate-400">AI Predictive Maintenance Platform</span>
+              <span class="badge-theme">Why Choose Radome</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-heading mt-2">Engineered for Reliability, Scale &amp; Outcomes</h2>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" id="whyPrevBtn" class="theme-toggle-btn" aria-label="Previous Slide">
+                <i data-lucide="chevron-left" class="w-4 h-4"></i>
+              </button>
+              <button type="button" id="whyNextBtn" class="theme-toggle-btn" aria-label="Next Slide">
+                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+              </button>
             </div>
           </div>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            "We don't innovate, We engineer AI-driven systems." Precision AI solutions for Aerospace, Manufacturing, Automotive, and Process industries.
-          </p>
-          <div class="flex items-center gap-3 pt-2">
-            <a href="https://www.linkedin.com/company/radometech/" target="_blank" rel="noopener" class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white hover:bg-[#0066CC] transition-colors" aria-label="LinkedIn">
-              <i data-lucide="linkedin" class="w-4 h-4"></i>
-            </a>
-            <a href="https://x.com/radometech" target="_blank" rel="noopener" class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white hover:bg-[#0066CC] transition-colors" aria-label="X Twitter">
-              <i data-lucide="twitter" class="w-4 h-4"></i>
-            </a>
-            <a href="https://www.instagram.com/radome_technologies" target="_blank" rel="noopener" class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white hover:bg-[#0066CC] transition-colors" aria-label="Instagram">
-              <i data-lucide="instagram" class="w-4 h-4"></i>
-            </a>
-            <a href="https://www.facebook.com/radometechnologies/" target="_blank" rel="noopener" class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white hover:bg-[#0066CC] transition-colors" aria-label="Facebook">
-              <i data-lucide="facebook" class="w-4 h-4"></i>
-            </a>
+
+          <!-- Slides -->
+          <div class="min-h-[190px]">
+            <div class="why-slide active">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-8 space-y-3">
+                  <span class="text-xs font-bold text-[#0066CC] dark:text-sky-400 uppercase tracking-wider">01 / Domain-First Engineering</span>
+                  <h3 class="text-xl sm:text-2xl font-bold text-heading">Built by Aerospace &amp; Systems Engineers, Not Generic Wrappers</h3>
+                  <p class="text-sm sm:text-base text-body leading-relaxed">
+                    Every model fuses physical domain constraints—thermodynamics, vibration spectra, flight dynamics, and supply-chain elasticity—with modern ML/DL so outputs are explainable and trusted by engineers.
+                  </p>
+                </div>
+                <div class="lg:col-span-4 grid grid-cols-2 gap-3">
+                  <div class="surface-alt p-4 rounded-xl border border-theme text-center">
+                    <div class="text-2xl font-extrabold text-[#0066CC] dark:text-sky-400">15+ Yrs</div>
+                    <div class="text-[11px] text-muted mt-1">Avionics &amp; Ops DNA</div>
+                  </div>
+                  <div class="surface-alt p-4 rounded-xl border border-theme text-center">
+                    <div class="text-2xl font-extrabold text-[#0066CC] dark:text-sky-400">2 Patents</div>
+                    <div class="text-[11px] text-muted mt-1">Defense IP Filed</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-slide">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-8 space-y-3">
+                  <span class="text-xs font-bold text-[#0066CC] dark:text-sky-400 uppercase tracking-wider">02 / Air-Gapped &amp; Edge Ready</span>
+                  <h3 class="text-xl sm:text-2xl font-bold text-heading">Seamless Integration Into Existing Infrastructure</h3>
+                  <p class="text-sm sm:text-base text-body leading-relaxed">
+                    Whether running inside a defense airbase, an OPC-UA shop floor, or a cloud retail warehouse, our software deploys on-premise, at the edge, or in hybrid cloud with sub-120ms telemetry response.
+                  </p>
+                </div>
+                <div class="lg:col-span-4 grid grid-cols-2 gap-3">
+                  <div class="surface-alt p-4 rounded-xl border border-theme text-center">
+                    <div class="text-2xl font-extrabold text-[#0066CC] dark:text-sky-400">&lt;120 ms</div>
+                    <div class="text-[11px] text-muted mt-1">Edge Inference</div>
+                  </div>
+                  <div class="surface-alt p-4 rounded-xl border border-theme text-center">
+                    <div class="text-2xl font-extrabold text-[#0066CC] dark:text-sky-400">Zero Lock-In</div>
+                    <div class="text-[11px] text-muted mt-1">On-Prem / Cloud</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-slide">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-8 space-y-3">
+                  <span class="text-xs font-bold text-[#0066CC] dark:text-sky-400 uppercase tracking-wider">03 / Measurable ROI</span>
+                  <h3 class="text-xl sm:text-2xl font-bold text-heading">We Don’t Just Deploy Algorithms — We Design Outcomes</h3>
+                  <p class="text-sm sm:text-base text-body leading-relaxed">
+                    Every engagement is anchored to hard operational KPIs: fewer AOG events, higher OEE, lower scrap rates, faster defect detection, and sharper inventory turns.
+                  </p>
+                </div>
+                <div class="lg:col-span-4 grid grid-cols-2 gap-3">
+                  <div class="surface-alt p-4 rounded-xl border border-theme text-center">
+                    <div class="text-2xl font-extrabold text-[#0066CC] dark:text-sky-400">+18%</div>
+                    <div class="text-[11px] text-muted mt-1">Avg. Plant OEE Lift</div>
+                  </div>
+                  <div class="surface-alt p-4 rounded-xl border border-theme text-center">
+                    <div class="text-2xl font-extrabold text-[#0066CC] dark:text-sky-400">-42%</div>
+                    <div class="text-[11px] text-muted mt-1">Unplanned Downtime</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dots -->
+          <div class="flex items-center gap-2 pt-6 mt-4 border-t border-theme">
+            <button type="button" class="why-dot h-2 rounded-full transition-all cursor-pointer bg-[#0066CC] w-7" aria-label="Slide 1"></button>
+            <button type="button" class="why-dot h-2 rounded-full transition-all cursor-pointer bg-slate-300 dark:bg-slate-600 w-2.5" aria-label="Slide 2"></button>
+            <button type="button" class="why-dot h-2 rounded-full transition-all cursor-pointer bg-slate-300 dark:bg-slate-600 w-2.5" aria-label="Slide 3"></button>
           </div>
         </div>
 
-        <!-- Col 2: Navigation Menu -->
-        <div class="space-y-3">
-          <span class="text-white font-bold text-sm block">Menu</span>
-          <ul class="space-y-2 text-slate-400">
-            <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
-            <li><a href="#what-we-do" class="hover:text-white transition-colors">What We Do</a></li>
-            <li><a href="#how-we-add-value" class="hover:text-white transition-colors">How We Add Value</a></li>
-            <li><a href="#our-work" class="hover:text-white transition-colors">Our Work</a></li>
-            <li><a href="#team" class="hover:text-white transition-colors">Explore Team</a></li>
-            <li><a href="#achievements" class="hover:text-white transition-colors">Achievements</a></li>
-          </ul>
-        </div>
+        <!-- Proven Success Stories -->
+        <div>
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="badge-theme">Proven Success Stories</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-heading mt-2">Real-World Case Studies</h2>
+            </div>
+            <a href="blogs.html" class="text-sm font-semibold text-[#0066CC] dark:text-sky-400 hover:underline inline-flex items-center gap-1">
+              Read Engineering Case Studies <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
 
-        <!-- Col 3: Pages & Products -->
-        <div class="space-y-3">
-          <span class="text-white font-bold text-sm block">Pages</span>
-          <ul class="space-y-2 text-slate-400">
-            <li><a href="#prohm" class="hover:text-white transition-colors">ProHM+</a></li>
-            <li><a href="#our-work" class="hover:text-white transition-colors">Process Industry Use Case</a></li>
-            <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
-            <li><a href="https://www.radometechnologies.com/privacy-policy/" target="_blank" rel="noopener" class="hover:text-white transition-colors">Privacy Policy</a></li>
-          </ul>
-        </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="surface-card rounded-2xl p-6 space-y-4">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-bold text-[#0066CC] dark:text-sky-400 uppercase">Aerospace &amp; Aviation</span>
+                <span class="font-semibold text-emerald-600 dark:text-emerald-400">21+ Aircrafts</span>
+              </div>
+              <h3 class="text-lg font-bold text-heading">ProHM+ Fleet Diagnostics &amp; FOQA Descent Optimization</h3>
+              <p class="text-sm text-body leading-relaxed">
+                Deployed tail-specific EGT trend modeling and automated FOQA flight-phase monitoring, cutting unscheduled engine inspections and improving fuel burn efficiency.
+              </p>
+              <a href="solutions/prohm-civil.html" class="inline-flex items-center gap-1 text-xs font-semibold text-[#0066CC] dark:text-sky-400 hover:underline">
+                View Solution <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </article>
 
-        <!-- Col 4: Address -->
-        <div class="space-y-3">
-          <span class="text-white font-bold text-sm block">Address</span>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            Radome Technologies &amp; Services Pvt Ltd<br>
-            #531, 2nd Floor, 14th Cross Rd,<br>
-            ISRO Layout, Bengaluru – 560078
-          </p>
-          <div class="pt-1 text-slate-400">
-            <div><strong>Working Hours:</strong> 9 AM – 6 PM IST</div>
-            <div class="mt-1"><strong>Enquiries:</strong> +91 87626 40093</div>
-            <div>sales@radometech.com</div>
+            <article class="surface-card rounded-2xl p-6 space-y-4">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-bold text-[#0066CC] dark:text-sky-400 uppercase">Tyre &amp; Manufacturing</span>
+                <span class="font-semibold text-emerald-600 dark:text-emerald-400">99.1% OCR</span>
+              </div>
+              <h3 class="text-lg font-bold text-heading">Automated Sidewall OCR &amp; Defect Classification</h3>
+              <p class="text-sm text-body leading-relaxed">
+                Replaced manual sidewall inspection with polar-unwrapped vision OCR and multi-class defect AI running at conveyor speed with near-zero escape rate.
+              </p>
+              <a href="solutions/tyre-ocr.html" class="inline-flex items-center gap-1 text-xs font-semibold text-[#0066CC] dark:text-sky-400 hover:underline">
+                View Solution <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </article>
+
+            <article class="surface-card rounded-2xl p-6 space-y-4">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-bold text-[#0066CC] dark:text-sky-400 uppercase">Retail &amp; Distribution</span>
+                <span class="font-semibold text-emerald-600 dark:text-emerald-400">93.5% Accuracy</span>
+              </div>
+              <h3 class="text-lg font-bold text-heading">Logismart &amp; SS Mobiles Multi-Store Intelligence</h3>
+              <p class="text-sm text-body leading-relaxed">
+                Unified SKU-store demand forecasting with IMEI ageing and scheme analytics, reducing stockouts by 41% and accelerating inventory turns across branches.
+              </p>
+              <a href="solutions/logismart.html" class="inline-flex items-center gap-1 text-xs font-semibold text-[#0066CC] dark:text-sky-400 hover:underline">
+                View Solution <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </article>
           </div>
         </div>
 
       </div>
+    </section>
 
-      <!-- Copyright -->
-      <div class="pt-8 text-center text-slate-400 text-xs">
-        © 2026 Radome Technologies. All Rights Reserved.
+    <!-- ======================================================================
+         5. OUR CLIENTS & PARTNERS
+         ====================================================================== -->
+    <section class="py-14 surface-alt border-b border-theme overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 text-center space-y-2">
+        <span class="badge-theme">Our Clients &amp; Partners</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-heading">Trusted Across High-Reliability Enterprises</h2>
       </div>
 
+      <!-- Infinite Marquee Strip -->
+      <div class="relative overflow-hidden py-2">
+        <div class="marquee-track gap-5">
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="shield" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">Defense Aviation Wings</span>
+          </div>
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="plane" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">Commercial Airline &amp; MRO Fleets</span>
+          </div>
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="disc" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">Global Automotive &amp; Tyre OEMs</span>
+          </div>
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="factory" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">Precision CNC &amp; Process Plants</span>
+          </div>
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="smartphone" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">SS Mobiles Retail Network</span>
+          </div>
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="award" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">Aerospace R&amp;D Ecosystem</span>
+          </div>
+          <!-- Duplicate for seamless loop -->
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="shield" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">Defense Aviation Wings</span>
+          </div>
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="plane" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">Commercial Airline &amp; MRO Fleets</span>
+          </div>
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="disc" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">Global Automotive &amp; Tyre OEMs</span>
+          </div>
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="factory" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">Precision CNC &amp; Process Plants</span>
+          </div>
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="smartphone" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">SS Mobiles Retail Network</span>
+          </div>
+          <div class="surface-card-static rounded-xl px-7 py-4 flex items-center gap-3 shrink-0">
+            <i data-lucide="award" class="w-5 h-5 text-[#0066CC] dark:text-sky-400"></i>
+            <span class="font-bold text-sm text-heading">Aerospace R&amp;D Ecosystem</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. LIFE AT RADOME
+         ====================================================================== -->
+    <section class="py-16 sm:py-20 border-b border-theme">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5 space-y-5">
+            <span class="badge-theme">Life at Radome</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-heading tracking-tight">
+              A Powerhouse of Engineers, Data Scientists &amp; Builders
+            </h2>
+            <p class="text-base text-body leading-relaxed">
+              They code with purpose, design with vision, and engineer for zero failure. Discover our leadership team, collaborative Bengaluru lab culture, awards, and media gallery.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-1">
+              <a href="life-at-radome.html" class="btn-primary">
+                <span>Explore Team &amp; Culture</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="research-labs.html" class="btn-secondary">
+                <span>Inside Research &amp; Labs</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-4">
+            <div class="surface-card-static rounded-2xl overflow-hidden h-44 sm:h-52">
+              <img src="assets/team/team_member1_Ftt4pkt.png" alt="Nagendra Prasad Kumble - Founder & CEO" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="surface-card-static rounded-2xl overflow-hidden h-44 sm:h-52">
+              <img src="assets/portfolio/mediaGalary1_o8aEAKb.jpg" alt="Radome Engineering Culture" class="w-full h-full object-cover">
+            </div>
+            <div class="surface-card-static rounded-2xl overflow-hidden h-44 sm:h-52 col-span-2 sm:col-span-1">
+              <img src="assets/certificates/award_image_JgfCg4f.png" alt="Radome Innovation Award" class="w-full h-full object-contain p-3 bg-white">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. LET'S CONNECT
+         ====================================================================== -->
+    <section class="py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-gradient-to-br from-[#0C213F] via-[#0E2B52] to-[#0055B3] text-white p-8 sm:p-12 lg:p-14 shadow-2xl relative overflow-hidden">
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-8 space-y-4">
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#00B4D8]">Let's Connect</span>
+              <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+                Ready to Engineer Intelligence That Performs?
+              </h2>
+              <p class="text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
+                Whether you are optimizing aircraft readiness, factory OEE, tyre quality inspection, or retail demand forecasting — talk directly with our Bengaluru engineering team.
+              </p>
+            </div>
+            <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+              <a href="contact.html" class="inline-flex items-center justify-center gap-2 bg-white text-[#0C213F] hover:bg-sky-50 font-bold px-6 py-3.5 rounded-xl shadow-lg transition-all w-full sm:w-auto">
+                <span>Contact Our Team</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="mailto:sales@radometech.com" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-6 py-3 rounded-xl transition-all w-full sm:w-auto text-sm">
+                <i data-lucide="mail" class="w-4 h-4 text-[#00B4D8]"></i>
+                <span>sales@radometech.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Hero Video Modal -->
+  <div id="heroVideoModal" class="hidden fixed inset-0 z-[80] flex items-center justify-center p-4">
+    <div id="heroVideoBackdrop" class="absolute inset-0 bg-slate-950/80 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-4xl rounded-2xl overflow-hidden bg-black border border-white/20 shadow-2xl">
+      <div class="flex items-center justify-between px-4 py-3 bg-[#0C213F] text-white">
+        <span class="text-sm font-bold">Radome Technologies — AI Capabilities Reel</span>
+        <button type="button" id="closeHeroVideoBtn" class="p-1.5 rounded-lg hover:bg-white/10 text-white cursor-pointer" aria-label="Close Video">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <video id="heroModalVideo" controls class="w-full max-h-[75vh] bg-black" poster="assets/images/hero_radome_defense.jpg">
+        <source src="https://www.radometechnologies.com/media/radome/reel/VIDEO_FOR_WEBSITE_17_MB_MVJF9S9.mp4" type="video/mp4">
+      </video>
     </div>
-  </footer>
+  </div>
 
-  <!-- Initialize Lucide Icons -->
-  <script>
-    lucide.createIcons();
-  </script>
+  <!-- Shared Footer -->
+  <div id="site-footer"></div>
 
-  <!-- Official Platform JavaScript -->
+  <script src="assets/js/solutions-data.js"></script>
+  <script src="assets/js/layout.js"></script>
   <script src="assets/js/main.js"></script>
-
 </body>
 </html>

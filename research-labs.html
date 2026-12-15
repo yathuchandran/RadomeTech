@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research &amp; Labs | Radome Technologies</title>
+  <meta name="description" content="Inside Radome Research & Labs: Flight Management System (FMS) R&D, defense patents, physics-informed neural networks, and industrial edge vision.">
+  <link rel="icon" type="image/png" href="assets/images/radomlogo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['"Inter"', 'sans-serif'] } } } };</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="research-labs" data-root="." class="surface-page antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="py-16 sm:py-20 bg-engineering-grid border-b border-theme">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <span class="badge-theme">Radome Research &amp; Labs</span>
+          <h1 class="text-4xl sm:text-5xl font-extrabold text-heading tracking-tight leading-tight">
+            Where Applied AI Meets Mission-Critical Engineering
+          </h1>
+          <p class="text-base sm:text-lg text-body leading-relaxed">
+            Our Bengaluru R&amp;D labs incubate next-generation aerospace navigation systems, physics-informed diagnostics, and ultra-low-latency vision models before they reach field deployment.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="solutions/fms.html" class="btn-primary">
+              <span>Explore FMS R&amp;D Program</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="contact.html" class="btn-secondary">Collaborate With Our Labs</a>
+          </div>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="surface-card-static rounded-2xl p-2">
+            <img src="assets/images/hero_radome_defense.jpg" alt="Radome Research & Labs" class="w-full h-72 object-cover rounded-xl">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Active Lab Tracks -->
+    <section class="py-16 sm:py-20 border-b border-theme">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12 space-y-2">
+          <span class="badge-theme">Active R&amp;D Tracks</span>
+          <h2 class="text-3xl font-extrabold text-heading">Lab Programs &amp; Prototypes</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="surface-card rounded-2xl p-8 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="badge-theme">Track 01 &bull; Avionics</span>
+              <span class="text-xs font-bold text-amber-600 dark:text-amber-400">Under Development</span>
+            </div>
+            <h3 class="text-xl font-bold text-heading">Next-Generation Flight Management System (FMS)</h3>
+            <p class="text-sm text-body leading-relaxed">
+              Combining deterministic DO-178C aligned path guidance with AI-assisted 4D trajectory optimization that adapts dynamically to weather, airspace, and live ProHM+ aircraft health telemetry.
+            </p>
+            <a href="solutions/fms.html" class="inline-flex items-center gap-1 text-xs font-semibold text-[#0066CC] dark:text-sky-400 hover:underline">
+              View FMS Program Brief <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <div class="surface-card rounded-2xl p-8 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="badge-theme">Track 02 &bull; Defense IP</span>
+              <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400">2 Patents Filed</span>
+            </div>
+            <h3 class="text-xl font-bold text-heading">Physics-Informed Prognostics &amp; Virtual Sensors</h3>
+            <p class="text-sm text-body leading-relaxed">
+              Hybrid neural-thermodynamic models capable of estimating unmeasured internal turbine and structural stresses even under sparse or noisy flight-recorder telemetry.
+            </p>
+            <a href="solutions/prohm-defence.html" class="inline-flex items-center gap-1 text-xs font-semibold text-[#0066CC] dark:text-sky-400 hover:underline">
+              Explore ProHM+ Defence <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <div class="surface-card rounded-2xl p-8 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="badge-theme">Track 03 &bull; Edge Vision</span>
+              <span class="text-xs font-bold text-[#0066CC] dark:text-sky-400">Production Lab</span>
+            </div>
+            <h3 class="text-xl font-bold text-heading">Sub-Surface &amp; Low-Contrast Optical AI</h3>
+            <p class="text-sm text-body leading-relaxed">
+              Specialized illumination-invariant vision transformers for embossed black-rubber tyre OCR, X-ray ply inspection, and high-speed manufacturing defect segmentation.
+            </p>
+            <a href="solutions/automotive-tyre.html" class="inline-flex items-center gap-1 text-xs font-semibold text-[#0066CC] dark:text-sky-400 hover:underline">
+              Explore Tyre Vision Suite <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <div class="surface-card rounded-2xl p-8 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="badge-theme">Track 04 &bull; Agentic AI</span>
+              <span class="text-xs font-bold text-[#0066CC] dark:text-sky-400">Enterprise Beta</span>
+            </div>
+            <h3 class="text-xl font-bold text-heading">Air-Gapped Enterprise RAG &amp; Diagnostic Co-Pilots</h3>
+            <p class="text-sm text-body leading-relaxed">
+              Building deterministic citation-grounded LLM assistants on Elivate AI that query thousands of aircraft maintenance manuals, fault trees, and plant SOPs securely on-premise.
+            </p>
+            <a href="solutions/elivate-ai.html" class="inline-flex items-center gap-1 text-xs font-semibold text-[#0066CC] dark:text-sky-400 hover:underline">
+              Explore Elivate AI <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/solutions-data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

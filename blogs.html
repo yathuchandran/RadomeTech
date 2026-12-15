@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blogs &amp; Engineering Insights | Radome Technologies</title>
+  <meta name="description" content="Technical articles, case studies, and research notes from Radome Technologies engineers across Aerospace PHM, Tyre Vision, Industrial OEE, and Enterprise AI.">
+  <link rel="icon" type="image/png" href="assets/images/radomlogo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['"Inter"', 'sans-serif'] } } } };</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="blogs" data-root="." class="surface-page antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="py-16 bg-engineering-grid border-b border-theme">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl space-y-4">
+          <span class="badge-theme">Blogs &amp; Case Studies</span>
+          <h1 class="text-4xl sm:text-5xl font-extrabold text-heading tracking-tight">
+            Engineering Notes From the Field
+          </h1>
+          <p class="text-base sm:text-lg text-body leading-relaxed">
+            Deep dives into predictive maintenance, aviation safety analytics, tyre computer vision, demand forecasting, and private enterprise GenAI.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap gap-2.5 mt-8">
+          <button type="button" data-filter="all" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-[#0066CC] text-white border border-[#0066CC] cursor-pointer">All Posts</button>
+          <button type="button" data-filter="aerospace" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-semibold surface-card-static text-body cursor-pointer">Aerospace &amp; Defence</button>
+          <button type="button" data-filter="industrial" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-semibold surface-card-static text-body cursor-pointer">Industrial &amp; Tyre AI</button>
+          <button type="button" data-filter="retail" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-semibold surface-card-static text-body cursor-pointer">Retail &amp; Platforms</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+
+        <article class="blog-card surface-card rounded-2xl overflow-hidden flex flex-col" data-category="aerospace">
+          <img src="assets/images/prohm_digital_twin.jpg" alt="ProHM+ Aviation" class="h-48 w-full object-cover">
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-xs text-muted">
+                <span class="font-bold text-[#0066CC] dark:text-sky-400">Aerospace &amp; Defence</span>
+                <span>6 min read</span>
+              </div>
+              <h2 class="text-lg font-bold text-heading">Tail-Specific Engine Prognostics: Why Fleet Averages Fail</h2>
+              <p class="text-sm text-body leading-relaxed">How EGT margin drift and mission-severity weighting eliminate surprise AOG events on defense and commercial fleets.</p>
+            </div>
+            <button type="button" class="read-blog-btn inline-flex items-center gap-1.5 text-xs font-bold text-[#0066CC] dark:text-sky-400 bg-transparent border-0 p-0 cursor-pointer"
+              data-cat="Aerospace & Defence"
+              data-title="Tail-Specific Engine Prognostics: Why Fleet Averages Fail"
+              data-meta="By Radome Aerospace AI Team • 6 min read"
+              data-img="assets/images/prohm_digital_twin.jpg"
+              data-body="<p class='mb-4'>Conventional maintenance relies on fixed flight-hour intervals and fleet-wide thresholds. Yet two identical engines operating on coastal versus high-altitude desert routes degrade along completely different curves.</p><p class='mb-4'>Within <strong>ProHM+</strong>, each tail number builds its own dynamic thermodynamic baseline across climb, cruise, and descent phases. By isolating true EGT margin shift from ambient temperature and payload variations, squadron and airline engineers spot compressor fouling and hot-section wear weeks in advance.</p><p>Result: fewer unscheduled removals, higher mission readiness, and quantifiable fuel savings under ICAO/CORSIA benchmarks.</p>">
+              <span>Read Full Article</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="blog-card surface-card rounded-2xl overflow-hidden flex flex-col" data-category="industrial">
+          <img src="assets/portfolio/home_portfolioimage5_2qQgm9G.jpg" alt="Tyre OCR Vision" class="h-48 w-full object-cover">
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-xs text-muted">
+                <span class="font-bold text-[#0066CC] dark:text-sky-400">Automotive &amp; Tyre AI</span>
+                <span>5 min read</span>
+              </div>
+              <h2 class="text-lg font-bold text-heading">Solving Black-on-Black Embossed Tyre Sidewall OCR</h2>
+              <p class="text-sm text-body leading-relaxed">Engineering polar unwrapping and multi-angle lighting normalization to read DOT codes on moving conveyors at 99.1% accuracy.</p>
+            </div>
+            <button type="button" class="read-blog-btn inline-flex items-center gap-1.5 text-xs font-bold text-[#0066CC] dark:text-sky-400 bg-transparent border-0 p-0 cursor-pointer"
+              data-cat="Automotive & Tyre AI"
+              data-title="Solving Black-on-Black Embossed Tyre Sidewall OCR"
+              data-meta="By Radome Vision Lab • 5 min read"
+              data-img="assets/portfolio/home_portfolioimage5_2qQgm9G.jpg"
+              data-body="<p class='mb-4'>Embossed rubber characters lack color contrast entirely—traditional OCR models struggle when rubber sheen, mold flash, and curvature distort every character.</p><p class='mb-4'>Our vision pipeline combines ring-light shadow enhancement with automated polar-to-cartesian unwrapping, flattening curved sidewall arcs into crisp horizontal strips before transformer-based recognition.</p><p>Paired with Radome’s Tyre Defect Classification and RTD models, plants gain end-to-end automated traceability and quality control.</p>">
+              <span>Read Full Article</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="blog-card surface-card rounded-2xl overflow-hidden flex flex-col" data-category="industrial">
+          <img src="assets/images/industrial_ai_precision.jpg" alt="Industrial Digital Twin" class="h-48 w-full object-cover">
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-xs text-muted">
+                <span class="font-bold text-[#0066CC] dark:text-sky-400">Industrial &amp; Manufacturing</span>
+                <span>4 min read</span>
+              </div>
+              <h2 class="text-lg font-bold text-heading">From Reactive Breakdowns to Live OEE Digital Twins</h2>
+              <p class="text-sm text-body leading-relaxed">Connecting legacy CNCs and process lines via edge gateways to uncover hidden micro-stoppages and thermal drift.</p>
+            </div>
+            <button type="button" class="read-blog-btn inline-flex items-center gap-1.5 text-xs font-bold text-[#0066CC] dark:text-sky-400 bg-transparent border-0 p-0 cursor-pointer"
+              data-cat="Industrial & Manufacturing"
+              data-title="From Reactive Breakdowns to Live OEE Digital Twins"
+              data-meta="By Radome Industrial Systems • 4 min read"
+              data-img="assets/images/industrial_ai_precision.jpg"
+              data-body="<p class='mb-4'>Most factories lose 15–25% of effective capacity not to major breakdowns, but to untracked micro-stoppages and gradual cycle-time drift.</p><p class='mb-4'>ProHM+ OEE &amp; Digital Twin ingests high-frequency spindle current, vibration, and PLC cycle tags to classify losses automatically and predict tool wear before scrap parts are produced.</p>">
+              <span>Read Full Article</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="blog-card surface-card rounded-2xl overflow-hidden flex flex-col" data-category="retail">
+          <img src="assets/portfolio/mediaGalary3_nSDO0ym.jpg" alt="Logismart Demand AI" class="h-48 w-full object-cover">
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-xs text-muted">
+                <span class="font-bold text-[#0066CC] dark:text-sky-400">Retail &amp; Business Analytics</span>
+                <span>5 min read</span>
+              </div>
+              <h2 class="text-lg font-bold text-heading">SKU-Store Demand Forecasting With Logismart &amp; CCM</h2>
+              <p class="text-sm text-body leading-relaxed">Pairing barcode-matched competitor pricing with hierarchical time-series models to lift inventory turns across retail chains.</p>
+            </div>
+            <button type="button" class="read-blog-btn inline-flex items-center gap-1.5 text-xs font-bold text-[#0066CC] dark:text-sky-400 bg-transparent border-0 p-0 cursor-pointer"
+              data-cat="Retail & Business Analytics"
+              data-title="SKU-Store Demand Forecasting With Logismart & CCM"
+              data-meta="By Radome Analytics Team • 5 min read"
+              data-img="assets/portfolio/mediaGalary3_nSDO0ym.jpg"
+              data-body="<p class='mb-4'>Retail demand rarely moves in isolation—competitor markdowns, local festivals, and store-level stockouts distort historical sales data.</p><p class='mb-4'>By combining <strong>Logismart</strong> hierarchical forecasting with <strong>Retail Barcode Web Scraping (CCM)</strong>, category teams anticipate demand shifts accurately and rebalance stock before shelves run dry.</p>">
+              <span>Read Full Article</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="blog-card surface-card rounded-2xl overflow-hidden flex flex-col" data-category="retail">
+          <img src="assets/images/Home_into_image_g6czVqe.jpg" alt="Elivate AI" class="h-48 w-full object-cover">
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-xs text-muted">
+                <span class="font-bold text-[#0066CC] dark:text-sky-400">Digital Platforms</span>
+                <span>4 min read</span>
+              </div>
+              <h2 class="text-lg font-bold text-heading">Deploying Private Enterprise RAG Safely With Elivate AI</h2>
+              <p class="text-sm text-body leading-relaxed">Why regulated engineering enterprises choose grounded citations, role-based access, and zero-retention private LLM routing.</p>
+            </div>
+            <button type="button" class="read-blog-btn inline-flex items-center gap-1.5 text-xs font-bold text-[#0066CC] dark:text-sky-400 bg-transparent border-0 p-0 cursor-pointer"
+              data-cat="Digital Platforms"
+              data-title="Deploying Private Enterprise RAG Safely With Elivate AI"
+              data-meta="By Radome Platform Architecture • 4 min read"
+              data-img="assets/images/Home_into_image_g6czVqe.jpg"
+              data-body="<p class='mb-4'>Enterprise teams want instant answers from technical manuals, maintenance logs, and SOPs—without leaking proprietary IP to public model endpoints.</p><p class='mb-4'><strong>Elivate AI</strong> delivers hybrid vector+keyword retrieval with strict document permissions and clickable source citations so every answer is verifiable.</p>">
+              <span>Read Full Article</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="blog-card surface-card rounded-2xl overflow-hidden flex flex-col" data-category="aerospace">
+          <img src="assets/portfolio/home_portfolioimage2_w3CROJK.jpg" alt="FOQA Safety" class="h-48 w-full object-cover">
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-xs text-muted">
+                <span class="font-bold text-[#0066CC] dark:text-sky-400">Aerospace Safety</span>
+                <span>5 min read</span>
+              </div>
+              <h2 class="text-lg font-bold text-heading">Automating FOQA Exceedance Triage Across Regional Fleets</h2>
+              <p class="text-sm text-body leading-relaxed">How unsupervised anomaly clustering helps flight safety officers catch emerging approach risks earlier.</p>
+            </div>
+            <button type="button" class="read-blog-btn inline-flex items-center gap-1.5 text-xs font-bold text-[#0066CC] dark:text-sky-400 bg-transparent border-0 p-0 cursor-pointer"
+              data-cat="Aerospace Safety"
+              data-title="Automating FOQA Exceedance Triage Across Regional Fleets"
+              data-meta="By Radome Flight Ops AI • 5 min read"
+              data-img="assets/portfolio/home_portfolioimage2_w3CROJK.jpg"
+              data-body="<p class='mb-4'>Traditional FOQA systems rely on static threshold rules that miss subtle multi-parameter precursors. Radome’s FOQA engine pairs deterministic safety gates with ML clustering across runway approaches, flap schedules, and sink-rate profiles.</p>">
+              <span>Read Full Article</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Blog Reader Modal -->
+  <div id="blogReaderModal" class="hidden fixed inset-0 z-[80] flex items-center justify-center p-4">
+    <div id="blogModalBackdrop" class="absolute inset-0 bg-slate-950/75 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-2xl max-h-[88vh] overflow-y-auto surface-card-static rounded-2xl shadow-2xl">
+      <div class="sticky top-0 flex items-center justify-between px-6 py-4 border-b border-theme surface-card-static">
+        <span id="blogModalCategory" class="badge-theme">Article</span>
+        <button type="button" id="closeBlogModal" class="theme-toggle-btn" aria-label="Close Article">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-5">
+        <img id="blogModalImg" src="" alt="" class="w-full h-56 object-cover rounded-xl">
+        <div>
+          <h2 id="blogModalTitle" class="text-2xl font-extrabold text-heading leading-snug"></h2>
+          <p id="blogModalMeta" class="text-xs text-muted mt-1"></p>
+        </div>
+        <div id="blogModalBody" class="text-sm sm:text-base text-body leading-relaxed"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/solutions-data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
